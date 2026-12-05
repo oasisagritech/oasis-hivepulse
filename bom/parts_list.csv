@@ -1,0 +1,12 @@
+id,part,qty,notes,price_usd
+01,Raspberry Pi Zero 2 W (or ESP32-S3),1,logger,
+02,SHT31 temperature and humidity sensor,1,in the brood box,
+03,Small microphone module,1,inside the hive,
+04,Camera module with close focus,1,under the bottom board,
+05,White LED light,1,switched on only for the daily photo,
+06,Sticky tray (white),1,replace as it fills,
+07,10 W solar panel,1,owner design value,
+08,3.2 V 6 Ah LiFePO4 battery and charge controller,1,owner design value,
+09,Weatherproof enclosure,1,bees seal gaps with propolis; plan for it,
+10,Optional: under-hive scale (load cells),1,not in the base kit,
+11,Optional: piezo vibration pickup,1,not in the base kit,

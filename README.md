@@ -1,0 +1,24 @@
+# HivePulse
+
+HivePulse is a beehive monitor. A temperature and humidity sensor in the brood box checks whether the nest stays near 34.5 to 35.5 degC. A microphone listens to the colony hum. A camera under the bottom board photographs the sticky tray once a day so fallen Varroa mites can be counted. Optional add-ons, not in the base kit, are a hive weight scale and a wall vibration pickup. Bee counts at the entrance are left out to keep cost and power low.
+
+**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. The OpenSCAD file has not been rendered, sliced or printed.
+
+## Contents
+- `src/hivepulse/core.py` - the calculation
+- `src/hivepulse/export.py` - writes the shared Oasis export format (checked by [oasis-discovery](https://github.com/oasisagritech/oasis-discovery))
+- `bom/parts_list.csv` - parts, no prices yet
+- `hardware/openscad/tray_camera_mount.scad` - editable mount, CAD drafted only
+- `hardware/wiring.md` - how the parts connect
+- `docs/FIELD_PROTOCOL.md` - how to run a first honest test
+- `tests/` - `pytest -q`
+
+## Known limits
+- Numbers marked 'owner design value' come from the owner's spec and have not been validated in any field or bench test.
+- The mite alert level (3 per day) is the owner design value; mite-drop thresholds in the literature depend on season and method, and daily drop is only a rough indicator.
+- Automatic mite counting from a tray photo has not been built or tested; the repo only supplies the arithmetic for a count you enter, and a first test is a hand count against the photo.
+- The link between hum pitch, or brood temperature changes, and swarming or queenlessness is untested here, so the code only reports numbers and never says a hive is about to swarm.
+- Opening a hive to install sensors disturbs the colony; do it at a suitable time.
+- Nothing has been built or measured yet.
+
+MIT licence. Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech. Works offline; no cloud service.
