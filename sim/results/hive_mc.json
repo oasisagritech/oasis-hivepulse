@@ -1,0 +1,136 @@
+{
+  "note": "Predicted from assumed colony behaviour and sensor errors; not measured.",
+  "runs": 200,
+  "seed": 20261208,
+  "brood_temperature": {
+    "perfect sensor in the brood": {
+      "sensor": {
+        "offset_u": 0.0,
+        "placement_c": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_abs_error_points": 0.535218253968254,
+      "p90_abs_error_points": 0.9920634920634896
+    },
+    "SHT31 in the brood (\u00b10.3 \u00b0C)": {
+      "sensor": {
+        "offset_u": 0.3,
+        "placement_c": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_abs_error_points": 10.71701388888889,
+      "p90_abs_error_points": 24.31547619047619
+    },
+    "SHT31 one frame away from the brood": {
+      "sensor": {
+        "offset_u": 0.3,
+        "placement_c": [
+          0.5,
+          2.0
+        ]
+      },
+      "mean_abs_error_points": 70.97321428571429,
+      "p90_abs_error_points": 94.94047619047619
+    }
+  },
+  "mite_alert": {
+    "hand count on the tray, 3-day mean": {
+      "count": {
+        "detect": 1.0,
+        "debris_per_day": 0.0,
+        "days": 3
+      },
+      "false_share_of_shown": 0.23840321141837645,
+      "missed_share_of_true": 0.1784941063266779
+    },
+    "photo count (85% found, 0.3 false/day), 3-day mean": {
+      "count": {
+        "detect": 0.85,
+        "debris_per_day": 0.3,
+        "days": 3
+      },
+      "false_share_of_shown": 0.23684210526315788,
+      "missed_share_of_true": 0.2116911234063026
+    },
+    "hand count on the tray, 7-day mean": {
+      "count": {
+        "detect": 1.0,
+        "debris_per_day": 0.0,
+        "days": 7
+      },
+      "false_share_of_shown": 0.16836354606406753,
+      "missed_share_of_true": 0.14216188524590165
+    },
+    "photo count, 7-day mean": {
+      "count": {
+        "detect": 0.85,
+        "debris_per_day": 0.3,
+        "days": 7
+      },
+      "false_share_of_shown": 0.14821713677488024,
+      "missed_share_of_true": 0.18007172131147542
+    }
+  },
+  "hum": {
+    "clean hum, fundamental strongest": {
+      "hum": {
+        "harmonic": [
+          0.3,
+          0.8
+        ],
+        "tone_hz": 100.0,
+        "tone_amp": 0.0
+      },
+      "fundamental": 1.0,
+      "second harmonic": 0.0,
+      "electrical tone": 0.0,
+      "other": 0.0
+    },
+    "small microphone, second harmonic up to 1.5x the fundamental": {
+      "hum": {
+        "harmonic": [
+          0.3,
+          1.5
+        ],
+        "tone_hz": 100.0,
+        "tone_amp": 0.0
+      },
+      "fundamental": 0.585,
+      "second harmonic": 0.415,
+      "electrical tone": 0.0,
+      "other": 0.0
+    },
+    "electrical tone at 100 Hz, 0.5x the hum": {
+      "hum": {
+        "harmonic": [
+          0.3,
+          0.8
+        ],
+        "tone_hz": 100.0,
+        "tone_amp": 0.5
+      },
+      "fundamental": 1.0,
+      "second harmonic": 0.0,
+      "electrical tone": 0.0,
+      "other": 0.0
+    },
+    "electrical tone at 100 Hz, 1.5x the hum": {
+      "hum": {
+        "harmonic": [
+          0.3,
+          0.8
+        ],
+        "tone_hz": 100.0,
+        "tone_amp": 1.5
+      },
+      "fundamental": 0.0,
+      "second harmonic": 0.0,
+      "electrical tone": 1.0,
+      "other": 0.0
+    }
+  }
+}

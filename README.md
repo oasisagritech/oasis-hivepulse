@@ -12,6 +12,7 @@ HivePulse is a beehive monitor. A temperature and humidity sensor in the brood b
 - `hardware/wiring.md` - how the parts connect
 - `docs/FIELD_PROTOCOL.md` - how to run a first honest test
 - `tests/` - `pytest -q`
+- `sim/` - virtual build: simulated colonies run through the calculations, with findings (`sim/README.md`)
 
 ## Known limits
 - Numbers marked 'owner design value' come from the owner's spec and have not been validated in any field or bench test.
