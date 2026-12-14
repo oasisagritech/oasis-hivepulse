@@ -1,5 +1,5 @@
 // HivePulse: bracket that holds the camera and light under a Langstroth bottom board, looking at the sticky tray
-// CAD drafted. Not yet rendered, sliced or printed. Check every dimension against the real part first.
+// CAD drafted. Rendered to STL; not sliced or printed. Check every dimension against the real part first.
 tray_w = 380;    // mm, sticky tray width (measure yours)
 cam_w = 25; cam_h = 24;
 arm = 120;       // mm, distance from camera to tray (adjust for the lens field of view)
