@@ -1,0 +1,49 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+............                                                             [100%]
+=================================== PASSES ====================================
+_________________________________ test_replay _________________________________
+---------------------------- Captured stdout call -----------------------------
+4 synthetic rows checked after export
+
+=========================== short test summary info ===========================
+PASSED sim/test_hive_mc.py::test_a_0_3_degree_offset_moves_the_band_share_a_lot
+PASSED sim/test_hive_mc.py::test_three_day_mite_alert_is_limited_by_counting_noise
+PASSED sim/test_hive_mc.py::test_a_seven_day_window_cuts_false_alerts
+PASSED sim/test_hive_mc.py::test_hum_fundamental_is_found_on_one_second_recordings
+PASSED sim/test_hive_mc.py::test_a_strong_electrical_tone_is_reported_as_the_hum
+PASSED sim/test_hive_mc.py::test_uses_the_kits_own_limits
+PASSED sim/test_replay.py::test_replay
+PASSED tests/test_core.py::test_band_share
+PASSED tests/test_core.py::test_mite_alert
+PASSED tests/test_core.py::test_dominant_frequency_finds_a_tone
+PASSED tests/test_core.py::test_bad_input
+PASSED tests/test_core.py::test_long_recording_finds_a_hum_between_scan_steps
+12 passed in 5.35s
+
+$ python sim/replay_export.py ../../evidence/hivepulse/synthetic-export.csv
+
+4 synthetic rows checked after export
+
+$ python sim/hive_mc.py --runs 50 --seed 20261215 --output ../../evidence/hivepulse/model.json
+
+Share of time in the 34.5-35.5 °C band, error in percentage points
+  perfect sensor in the brood                        mean   0.5   p90   1.1
+  SHT31 in the brood (±0.3 °C)                       mean  11.3   p90  20.2
+  SHT31 one frame away from the brood                mean  65.5   p90  95.9
+
+Mite alert (mean drop >= 3/day), per day of a 60-day season
+  hand count on the tray, 3-day mean                      false when shown   31%   missed   20%
+  photo count (85% found, 0.3 false/day), 3-day mean      false when shown   29%   missed   25%
+  hand count on the tray, 7-day mean                      false when shown   22%   missed   16%
+  photo count, 7-day mean                                 false when shown   18%   missed   24%
+
+What dominant_frequency returns
+  clean hum, fundamental strongest                               fundamental 100%  second harmonic   0%  electrical tone   0%  other   0%
+  small microphone, second harmonic up to 1.5x the fundamental   fundamental  52%  second harmonic  48%  electrical tone   0%  other   0%
+  electrical tone at 100 Hz, 0.5x the hum                        fundamental 100%  second harmonic   0%  electrical tone   0%  other   0%
+  electrical tone at 100 Hz, 1.5x the hum                        fundamental   0%  second harmonic   0%  electrical tone 100%  other   0%
+
+wrote ..\..\evidence\hivepulse\model.json
+
+Result: 12 passed

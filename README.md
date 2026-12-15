@@ -1,8 +1,10 @@
 # HivePulse
 
+**Software prototype (TRL 3)** · Hive summaries and CSV export. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 HivePulse is a beehive monitor. A temperature and humidity sensor in the brood box checks whether the nest stays near 34.5 to 35.5 degC. A microphone listens to the colony hum. A camera under the bottom board photographs the sticky tray once a day so fallen Varroa mites can be counted. Optional add-ons, not in the base kit, are a hive weight scale and a wall vibration pickup. Bee counts at the entrance are left out to keep cost and power low.
 
-**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. The OpenSCAD file has not been rendered, sliced or printed.
+**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. Physical print and fit checks are pending.
 
 ## Contents
 - `src/hivepulse/core.py` - the calculation
@@ -25,7 +27,7 @@ HivePulse is a beehive monitor. A temperature and humidity sensor in the brood b
 Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech. Works offline; no cloud service.
 
 ## Cite
-Haddad H. (2026). HivePulse v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876760
+Haddad H. (2026). HivePulse v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876760
 
 ## License
 

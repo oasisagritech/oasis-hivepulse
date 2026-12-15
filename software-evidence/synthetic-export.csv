@@ -1,0 +1,5 @@
+site_id,entity_id,batch_id,timestamp_utc,kit_slug,kit_version,kit_doi,quality_flag,operator_id,data_origin,brood_temp_c,mite_drop_per_day,dominant_freq_hz,in_band_share,count_flag
+SIM,SIM01,SIM01,2026-01-01T00:00:00Z,hivepulse,0.2.0,10.5281/zenodo.24876760,OK,REPLAY,SYNTHETIC,34,1,225.0,0.0,
+SIM,SIM01,SIM01,2026-01-02T00:00:00Z,hivepulse,0.2.0,10.5281/zenodo.24876760,OK,REPLAY,SYNTHETIC,35,3,225.0,0.5,
+SIM,SIM01,SIM01,2026-01-03T00:00:00Z,hivepulse,0.2.0,10.5281/zenodo.24876760,OK,REPLAY,SYNTHETIC,35,5,225.0,0.6666666666666666,True
+SIM,SIM01,SIM01,2026-01-04T00:00:00Z,hivepulse,0.2.0,10.5281/zenodo.24876760,OK,REPLAY,SYNTHETIC,36,7,225.0,0.5,True
