@@ -3,10 +3,10 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'HivePulse: brood temperature, hive sound and Varroa mite-fall records for beehives'
-abstract: HivePulse software prototype for hive summaries and csv export. The test recovered a generated
-  225 Hz component, checked temperatures and waited three days before applying the count rule. The existing
-  model also ran 50 repeats per setting with seed 20261215. Physical calibration and field validation
-  are pending.
+abstract: A beehive node that logs brood-box temperature and humidity, records the colony hum and photographs
+  the sticky tray daily so fallen Varroa mites can be counted. It is a research prototype; nothing has
+  been built or measured yet.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.
 authors:
 - given-names: Hicham
   family-names: Haddad
