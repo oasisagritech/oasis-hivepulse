@@ -5,9 +5,9 @@
 // shelf and camera window.
 tray_w = 380;    // mm, sticky tray width (measure yours)
 cam_w = 25; cam_h = 24;
-arm = 120;       // mm, distance from camera to tray (adjust for the lens field of view)
+arm = 165;       // mm, shelf height: puts a Camera Module 3 Wide about 16 cm above the tray, wide enough for 38 cm
 eps = 0.05;
-lens_y = -26;    // camera axis; a 16-LED ring (44.5 mm outside) is taped under the shelf around it
+lens_y = -110;   // far enough forward that the upright stays out of the picture;    // camera axis; a 16-LED ring (44.5 mm outside) is taped under the shelf around it
 $fn = 48;
 module rr2d(w, d, r) {   // rounded rectangle, centred (hull of four circles)
   rr = min(r, w/2, d/2);
@@ -44,10 +44,11 @@ module bracket() {
       }
       // gussets under the shelf, at the sides (clear of the camera's view)
       for (x = [3, 54]) translate([x, 0, 0]) rotate([90, 0, 90]) linear_extrude(height = 3)
-        polygon([[0.5, arm - 8 + eps], [-42, arm - 8 + eps], [0.5, arm - 8 - 42.5]]);
+        difference() { polygon([[0.5, arm - 8 + eps], [lens_y - 16, arm - 8 + eps], [0.5, arm - 8 - (16.5 - lens_y)]]); offset(delta = -9) polygon([[0.5, arm - 8 + eps], [lens_y - 16, arm - 8 + eps], [0.5, arm - 8 - (16.5 - lens_y)]]); }   // triangular window
     }
-    // Raspberry Pi Camera Module 3 (from its mechanical drawing): lens window, four M2 pilots 21 x 12.5,
+    // Raspberry Pi Camera Module 3 Wide (from its mechanical drawing): lens window, four M2 pilots 21 x 12.5,
     // and a relief under the flex. The board sits on top of the shelf, lens down, ribbon toward the upright.
+    translate([12, lens_y + 27, arm - 9]) cube([36, -lens_y - 39, 10]);      // lightening window behind the ring
     translate([30, lens_y, 0]) {
       translate([-6, -6, arm - 9]) cube([12, 12, 10]);
       translate([-5, -13, arm - 1.5]) cube([10, 7.2, 3]);
@@ -59,7 +60,7 @@ module bracket() {
 }
 module shelf2d(k) {   // plan of the shelf, y from -30 to 8, inset by k
   hull() {
-    for (x = [6, 54]) translate([x, -44]) circle(r = 6 - k);
+    for (x = [6, 54]) translate([x, lens_y - 18]) circle(r = 6 - k);
     for (x = [3, 57]) translate([x, 5]) circle(r = 3 - k);
   }
 }

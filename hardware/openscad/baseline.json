@@ -1,12 +1,12 @@
 {
  "tray_camera_mount": {
-  "volume": 69474.6,
+  "volume": 125333.8,
   "bed_area": 1714.9,
-  "overhang": 2821.4,
+  "overhang": 5376.1,
   "size": [
    60.0,
-   80.0,
-   120.0
+   164.0,
+   165.0
   ]
  }
 }
