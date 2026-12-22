@@ -7,6 +7,7 @@ tray_w = 380;    // mm, sticky tray width (measure yours)
 cam_w = 25; cam_h = 24;
 arm = 120;       // mm, distance from camera to tray (adjust for the lens field of view)
 eps = 0.05;
+lens_y = -26;    // camera axis; a 16-LED ring (44.5 mm outside) is taped under the shelf around it
 $fn = 48;
 module rr2d(w, d, r) {   // rounded rectangle, centred (hull of four circles)
   rr = min(r, w/2, d/2);
@@ -31,6 +32,11 @@ module bracket() {
         translate([30, 4, 0]) linear_extrude(height = eps) rr2d(58.8, 6.8, 2.4);
         translate([30, 4, 0.6]) linear_extrude(height = arm - 0.6) rr2d(60, 8, 3);
       }
+      // foot flange: screws down to the board that carries the tray, on the side away from the camera
+      translate([0, 4, 0]) linear_extrude(height = 5) hull() {
+        square([60, 2]);
+        for (x = [5, 55]) translate([x, 21]) circle(r = 5);
+      }
       // camera shelf: rounded corners, softened top edge
       translate([0, 0, arm - 8]) hull() {
         linear_extrude(height = 8 - 0.8) shelf2d(0);
@@ -38,15 +44,22 @@ module bracket() {
       }
       // gussets under the shelf, at the sides (clear of the camera's view)
       for (x = [3, 54]) translate([x, 0, 0]) rotate([90, 0, 90]) linear_extrude(height = 3)
-        polygon([[0.5, arm - 8 + eps], [-27, arm - 8 + eps], [0.5, arm - 8 - 27.5]]);
+        polygon([[0.5, arm - 8 + eps], [-42, arm - 8 + eps], [0.5, arm - 8 - 42.5]]);
     }
-    translate([30 - (cam_w-6)/2, -20, arm - 9]) cube([cam_w-6, cam_h-6, 10]);
+    // Raspberry Pi Camera Module 3 (from its mechanical drawing): lens window, four M2 pilots 21 x 12.5,
+    // and a relief under the flex. The board sits on top of the shelf, lens down, ribbon toward the upright.
+    translate([30, lens_y, 0]) {
+      translate([-6, -6, arm - 9]) cube([12, 12, 10]);
+      translate([-5, -13, arm - 1.5]) cube([10, 7.2, 3]);
+      for (x = [-10.5, 10.5], y = [0, -12.4]) translate([x, y, arm - 9]) cylinder(d = 1.8, h = 10);
+    }
+    for (x = [14, 46]) translate([x, 19, -1]) cylinder(d = 4.5, h = 8);     // wood screws
     translate([0, 10, 0]) rotate([90, 0, 0]) linear_extrude(height = 12) truss_windows_2d();
   }
 }
 module shelf2d(k) {   // plan of the shelf, y from -30 to 8, inset by k
   hull() {
-    for (x = [6, 54]) translate([x, -24]) circle(r = 6 - k);
+    for (x = [6, 54]) translate([x, -44]) circle(r = 6 - k);
     for (x = [3, 57]) translate([x, 5]) circle(r = 3 - k);
   }
 }
