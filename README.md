@@ -4,13 +4,13 @@
 
 HivePulse is a beehive monitor. A temperature and humidity sensor in the brood box checks whether the nest stays near 34.5 to 35.5 degC. A microphone listens to the colony hum. A camera under the bottom board photographs the sticky tray once a day so fallen Varroa mites can be counted. Optional add-ons, not in the base kit, are a hive weight scale and a wall vibration pickup. Bee counts at the entrance are left out to keep cost and power low.
 
-**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are given where a source was found; the sticky tray, battery and charge controller, optional hive scale and optional vibration pickup still need a quote. The OpenSCAD file has not been rendered, sliced or printed.
+**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are given where a source was found; the sticky tray, battery and charge controller, optional hive scale and optional vibration pickup still need a quote. The OpenSCAD file has been rendered but not sliced or printed.
 
 ## Contents
 - `src/hivepulse/core.py` - the calculation
 - `src/hivepulse/export.py` - writes the shared Oasis export format (checked by [oasis-discovery](https://github.com/oasisagritech/oasis-discovery))
 - `bom/parts_list.csv` - parts, with prices where a source was found
-- `hardware/openscad/tray_camera_mount.scad` - editable mount, CAD drafted only
+- `hardware/openscad/tray_camera_mount.scad` - editable mount, CAD rendered only
 - `hardware/wiring.md` - how the parts connect
 - `docs/FIELD_PROTOCOL.md` - how to run a first honest test
 - `tests/` - `pytest -q`
