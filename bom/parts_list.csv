@@ -1,12 +1,12 @@
-id,part,qty,notes,price_usd
-01,Raspberry Pi Zero 2 W (or ESP32-S3),1,logger,
-02,SHT31 temperature and humidity sensor,1,in the brood box,
-03,Small microphone module,1,inside the hive,
-04,Raspberry Pi Camera Module 3 Wide,1,above the sticky tray; 102 degree view; listed 38.50 at adafruit.com (product 5658) on 2026-12-22 (out of stock that day),38.50
-05,White LED light,1,switched on only for the daily photo,
-06,Sticky tray (white),1,replace as it fills,
-07,10 W solar panel,1,owner design value,
-08,3.2 V 6 Ah LiFePO4 battery and charge controller,1,owner design value,
-09,Weatherproof enclosure,1,bees seal gaps with propolis; plan for it,
-10,Optional: under-hive scale (load cells),1,not in the base kit,
-11,Optional: piezo vibration pickup,1,not in the base kit,
+id,part,qty,notes,unit_usd_low,unit_usd_high,source
+01,Raspberry Pi Zero 2 W (or ESP32-S3),1,logger,15.00,19.00,https://raspberry.tips/en/raspberrypi-infos/raspberry-pi-prices-lifecycle
+02,SHT31 temperature and humidity sensor,1,in the brood box,13.95,13.95,https://www.adafruit.com/products/2857
+03,Small microphone module,1,inside the hive,6.95,6.95,https://www.adafruit.com/product/3421
+04,Raspberry Pi Camera Module 3 Wide,1,above the sticky tray; 102 degree view; listed 38.50 at adafruit.com (product 5658) on 2026-12-22 (out of stock that day),38.50,38.50,https://www.adafruit.com/product/5658
+05,White LED light,1,switched on only for the daily photo; 16-LED ring,9.95,11.95,https://www.adafruit.com/search?q=neopixel+ring+16
+06,Sticky tray (white),1,replace as it fills,,,Needs a quote
+07,10 W solar panel,1,owner design value,27.90,27.90,https://www.acopower.com/collections/small-charge-panels
+08,3.2 V 6 Ah LiFePO4 battery and charge controller,1,owner design value,,,Needs a quote
+09,Weatherproof enclosure,1,bees seal gaps with propolis; plan for it,9.95,19.95,https://www.adafruit.com/product/3931
+10,Optional: under-hive scale (load cells),1,not in the base kit,,,Needs a quote
+11,Optional: piezo vibration pickup,1,not in the base kit,,,Needs a quote
