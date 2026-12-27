@@ -12,6 +12,12 @@ Source: `tray_camera_mount.scad` (OpenSCAD 2021.01 or later). Board and sensor s
 
 **Revision 3 (2026-12-18):** the upright is now a truss: 8 mm rails with 4 mm diagonal struts at 45 degrees, so it still prints standing up with no support inside the openings. Rounded vertical edges, a chamfered bed edge, a camera shelf with rounded corners and a softened top edge, and two side gussets under the shelf that stay clear of the camera's view. The arm length (camera-to-tray distance), shelf and camera window are unchanged. Volumes are solid volumes; actual filament depends on infill. Checks: `parts_check.json` with the Oasis parts checker (`tools/parts_check/parts_check.py` in the oasisagritech-site repo).
 
+## Printing
+
+- Stage 1, bench and demo: PLA+, indoors only. It softens at about 55–60 °C: never outdoors or in a barn, and never left in a parked vehicle or closed trunk in a warm climate.
+- Stage 2, field trial, once the geometry is settled: ASA for sun and barns, or PETG for shade. Set `material_profile` to `ASA_FIELD` or `PETG_FIELD` and export again; the STL files are `PLA_BENCH`.
+- Guide: https://oasisagritech.org/designs/print-guide/
+
 3D view: https://oasisagritech.org/designs/hivepulse/
 
 Licence: CERN-OHL-P-2.0 (hardware).
